@@ -1,11 +1,17 @@
 # Template
 
 ---
-status: Accepted|InProgress|Rejected|ToBeConfirmed
-date: xx/xx/2025
-decider's:
-decision: 
-description:
+
+**Status**: Accepted|InProgress|Rejected|ToBeConfirmed
+
+**Date**: xx/xx/2025
+
+**Decider's:**
+
+**Decision:**
+
+**Description:**
+
 ---
 
 ## Context and Problem Statement
