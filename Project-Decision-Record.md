@@ -1,28 +1,50 @@
-# Template
+# Decision Log
 
 ---
 
-**Status**: Accepted|InProgress|Rejected|ToBeConfirmed
+**Status**: Accepted
 
-**Date**: xx/xx/2025
+**Date**: 11/02/2025
 
-**Decider's:**
+**Decider's**: Spencer O'Hegarty and Aasim Ahmed
 
-**Decision:**
+**Decision:** Incorporate 'Clean-architectural' principles.
 
-**Description:**
+**Description:** The service is expected to be delivered in an agile manner which will necessiate the ability to eaily modify and scale the service at any time throughout the development lifecycle. The correct choice of architectural principles will be key to facilitating this outcome.
 
 ---
 
 ## Context and Problem Statement
 
+Align with an approach throughout the development phase which will promote best-practices not least the separation of concerns, testability, flexibility, maintainability and scalability.
+
 ## Decision Drivers
+
+Ensure adherence to a modern standards approach to software development.
 
 ## Considered Options
 
+N-Tier
+Mediator (Observer approach)
+
 ## Decision Outcome
+
+The use of MediatR or creation of an in-house mediator-pattern approach would eliminiate the explicit use of a use-case interface and mapping constructs between layers. However, the reconcillation of requests to use-case behaviour is not defined explicitly (via the IOC container) therefore it has been agreed that the explicit intention aligned to an expected response would be un-clear and possibly make it harder to on-board.
+
+N-tier is rejected outright .
+
+Apply clean-architechtural principles where appropriate.
+* It divides the system into layers, each with a specific responsibility, making the code easier to manage and understand;
+* Allows isolation of business logic from external dependencies, facilitating cleaner unit tests;
+* It allows the modification or replacement of components (like databases or UI frameworks) with minimal impact on the rest of the system;
+* Clear boundaries and well-defined interfaces allows the straightforward maintainance and iteration of the codebase;
+* It supports the growth of the application by keeping the architecture modular and organized.
 
 ## Consequences
 
+Requirement to upskill
+Potential for increased vebosity in the codebase
+
 ## More Information
+
 
