@@ -1,5 +1,6 @@
 # Decision Log
 
+Use the [template](https://github.com/DFE-Digital/find-school-choices/blob/main/docs/PROJECT-DECISION-TEMPLATE.md) to document decisions
 ---
 
 **Status**: Accepted
