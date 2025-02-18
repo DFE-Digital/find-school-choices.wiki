@@ -3,6 +3,46 @@
 Use the [template](https://github.com/DFE-Digital/find-school-choices/blob/main/docs/PROJECT-DECISION-TEMPLATE.md) to document decisions
 ---
 
+Decision Ways of working - peer review
+Status: Accepted
+
+Date: 18/02/2025
+
+Decider's: Spencer O'Hegarty and Aasim Ahmed
+
+## Decision:
+
+Favour walkthroughs than pull requests for larger pieces of work. 
+Trunk-based development (push to `main` directly).
+Allow the pipeline to tell us when something requires attention
+
+## Description:
+
+// TODO AASIM
+
+## Context and Problem Statement
+
+// TODO AASIM
+
+## Decision Drivers
+
+We are a small team that can communicate and want to minimise barriers to iterating.
+
+## Considered Options
+
+Feature branches - team not large enough
+
+## Decision Outcome
+
+Follow trunk-based development and see how we progress.
+
+## Consequences
+
+## More Information
+
+[Overview of trunk-based development](https://trunkbaseddevelopment.com/)
+---
+
 **Status**: Accepted
 
 **Date**: 11/02/2025
