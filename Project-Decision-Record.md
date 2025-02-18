@@ -3,15 +3,13 @@
 Use the [template](https://github.com/DFE-Digital/find-school-choices/blob/main/docs/PROJECT-DECISION-TEMPLATE.md) to document decisions
 ---
 
-Decision Ways of working - peer review
-
 Status: Accepted
 
 Date: 18/02/2025
 
 Decider's: Spencer O'Hegarty and Aasim Ahmed
 
-## Decision:
+## Decision: Ways of working - peer review
 
 Favour walkthroughs than pull requests for larger pieces of work. 
 Trunk-based development (push to `main` directly).
