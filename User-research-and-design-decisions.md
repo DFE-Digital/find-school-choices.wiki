@@ -1,6 +1,6 @@
 ## School profiles UR
 
-Ofsted Big Listen - GOV.UK https://www.gov.uk/government/news/ofsted-sets-out-proposals-for-fairer-education-inspections-and-new-more-detailed-report-cards. Ofsted scorecard coming out providing more comprehensive assessments.
+[Ofsted Big Listen - GOV.UK](https://www.gov.uk/government/news/ofsted-sets-out-proposals-for-fairer-education-inspections-and-new-more-detailed-report-cards). Ofsted scorecard coming out providing more comprehensive assessments.
 
 [School profiles UR Trello board](
 https://trello.com/b/utGE34dZ/ur-school-accountability-and-performance) (managed by Ehsan Uddin DM)
