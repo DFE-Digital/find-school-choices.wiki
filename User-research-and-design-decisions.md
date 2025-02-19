@@ -36,3 +36,29 @@ https://www.schoolperformancetables.com/
  
 Similar schools platform - FFT 
 https://schoolslikeyours.ffteducationdatalab.org.uk/
+
+
+Notes from call early Feb with Holly M
+
+```
+Biggest problem is goals of service on CSCP so couldn't progress discovery
+
+Unable to differentiate between "Holding schools accountable", "Choosing a school for parent / students"...
+EES taking publication data from March so first can be dropped? Very difficult to understand "holding schools accountable" goal; is it funding, is it multi-year, is it academic improvement not being defined? No research on "accountability"- isn't Ofsted delegated this reponsibility as an arm of DfE?
+
+CSCP has not changed much since 2014.
+
+Policy providing "headline measures" to try and provide data, giving a non-biased hollisitic view of the school. But that leads to difficulty parents interpreting that.
+
+TOCONSIDER --- 2014 concepts; forcing the parent through a choice, ranking priorities, how does the policy side feel? Forces parent choice based on time-bandwith and criteria.
+
+Consider different services - one to rapidly enable student/parent choice based on primary paths with not as much time, consider a form? One for the broader presentation of more comprehensive data?
+
+Holly to get some links over - private company presentation of data accessible graphs. unsure licensing etc.
+
+From development, 2 buckets of problems;
+
+presentation focused Scorecard - Ofsted, school-choice
+Data-services, GIAP, CSCP, GIAS etc... cross-domain use-cases, internal API.
+
+```
