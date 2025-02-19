@@ -5,7 +5,7 @@ https://trello.com/b/utGE34dZ/ur-school-accountability-and-performance) (managed
 
 ## CSCP UR 
 
-From Holly M and Samantha and stored in DataServiceLines SharePoint.
+From Holly M and Samantha and stored in DataServiceLines SharePoint. Access via CSCP team?
 
 [Parent folder](https://educationgovuk.sharepoint.com/:f:/r/sites/DataServiceLines/Shared%20Documents/CSCP%202023?csf=1&web=1&e=iSnigH&xsdata=MDV8MDJ8fDQ4YTk4ZDQzMGYxMTRmMjE1YTE5MDhkZDQ5ZDE2NGNhfGZhZDI3N2M5YzYwYTRkYTFiNWYzYjNiOGIzNGE4MmY5fDB8MHw2Mzg3NDc4ODU4NDQ0NTM5MTN8VW5rbm93bnxWR1ZoYlhOVFpXTjFjbWwwZVZObGNuWnBZMlY4ZXlKV0lqb2lNQzR3TGpBd01EQWlMQ0pRSWpvaVYybHVNeklpTENKQlRpSTZJazkwYUdWeUlpd2lWMVFpT2pFeGZRPT18MXxMMk5vWVhSekx6RTVPbTFsWlhScGJtZGZUakpaTWs1RVVUSk9SR3QwVG1wa2FWcERNREJaVkVreFRGUnJOVmw2YTNSWk1rNXRXbGRGTkU1RVJUQk5lbWMxUUhSb2NtVmhaQzUyTWk5dFpYTnpZV2RsY3k4eE56TTVNVGt3T1RNeE9ESXd8YTE0ZWNiOGY5ZGEyNGE3NDVhMTkwOGRkNDlkMTY0Y2F8MmMzNjg1YTMxYzAwNDhiYjhhOGFhMzZlZGZmYWU1MmM%3D&sdata=TGdJdW5iWllhTy9Rb3RGeG5kZnRyMi9hb0lmcEhkQzJnWXNJdzNZdk00RT0%3D&ovuser=fad277c9-c60a-4da1-b5f3-b3b8b34a82f9%2CAasim.AHMED%40EDUCATION.GOV.UK)
  
